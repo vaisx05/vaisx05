@@ -10,10 +10,7 @@
 
 <a href="https://github.com/vaisx05">GitHub</a> · <a href="https://vaishakt.netlify.app/">Website</a> · <a href="https://x.com/vaishakt05">X</a>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=vaisx05&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=vaisx05&mode=dark&v=2026-11-11" width="100%" alt="About Vaishak T: Open-source maintainer" />
-</picture>
+<img src="cards/about.svg" width="100%" alt="Vaishak T: Backend &amp; security engineer" />
 
 ### Up close
 
